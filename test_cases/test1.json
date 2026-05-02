@@ -1,0 +1,5 @@
+{
+  "input": "NullReferenceException at line 42 in PaymentService",
+  "expected_error_type": "NullReferenceException",
+  "expected_severity": "High"
+}

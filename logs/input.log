@@ -1,0 +1,10 @@
+
+[2026-05-02T00:53:30.847943]
+File analyzed: sample.log
+
+2026-05-01 10:15:32 ERROR NullReferenceException at line 42
+Object reference not set to an instance of an object
+
+2026-05-01 10:16:10 ERROR IndexOutOfRangeException
+Index was outside the bounds of the array
+--------------------------------------------------

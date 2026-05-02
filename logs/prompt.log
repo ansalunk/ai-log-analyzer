@@ -1,0 +1,52 @@
+
+[2026-05-02T00:23:50.205819]
+
+You are an expert software engineer analyzing application logs.
+
+Analyze the following logs and extract:
+
+1. error_type
+2. root_cause
+3. suggested_fix
+4. severity (Low, Medium, High)
+
+Return ONLY valid JSON in this format:
+{
+  "error_type": "...",
+  "root_cause": "...",
+  "suggested_fix": "...",
+  "severity": "..."
+}
+
+Logs:
+NullReferenceException at line 42 in PaymentService
+
+--------------------------------------------------
+
+[2026-05-02T00:53:30.849687]
+You are an expert software engineer tasked with diagnosing application logs.
+
+Requirements:
+1. Carefully analyze the given application logs.
+2. Extract these fields (fill with 'N/A' if unknown):
+   - error_type: Concise summary of the error type.
+   - root_cause: Brief explanation of the underlying issue.
+   - suggested_fix: Concrete, actionable steps to fix the problem.
+   - severity: One of ['Low', 'Medium', 'High'] based on urgency/impact.
+
+Response Format (return ONLY valid JSON, nothing else):
+{
+  "error_type": "...",
+  "root_cause": "...",
+  "suggested_fix": "...",
+  "severity": "..." 
+}
+
+==== LOGS BEGIN ====
+2026-05-01 10:15:32 ERROR NullReferenceException at line 42
+Object reference not set to an instance of an object
+
+2026-05-01 10:16:10 ERROR IndexOutOfRangeException
+Index was outside the bounds of the array
+==== LOGS END ====
+--------------------------------------------------
